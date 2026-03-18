@@ -1,0 +1,82 @@
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@600&display=swap');
+
+body{
+  margin:0;
+  overflow:hidden;
+  background:#020617;
+}
+
+.container{
+  position:relative;
+  width:100vw;
+  height:100vh;
+  background:radial-gradient(circle at center,#0f172a,#020617);
+}
+
+/* TITLE */
+
+.title{
+
+  position:absolute;
+  top:20%;
+  left:50%;
+  transform:translate(-50%,-50%);
+
+  font-family:"Orbitron",sans-serif;
+  font-size:5.8rem;
+  letter-spacing:10px;
+
+  background:linear-gradient(
+  120deg,
+  #f1f5f9,
+  #cbd5f5,
+  #ffffff,
+  #9ca3af
+  );
+
+  -webkit-background-clip:text;
+  color:transparent;
+
+  text-shadow:
+  0 0 20px rgba(255,255,255,.7),
+  0 0 60px rgba(200,220,255,.4);
+
+  opacity:.85;
+}
+
+/* BUBBLES */
+
+.bubble{
+
+  position:absolute;
+  bottom:-150px;
+
+  border-radius:50%;
+  object-fit:cover;
+
+  animation:floatUp 18s linear;
+
+  box-shadow:
+  0 0 10px rgba(255,255,255,.4),
+  0 0 30px rgba(0,200,255,.5);
+}
+
+/* FLOAT */
+
+@keyframes floatUp{
+
+  0%{
+    transform:translateY(0) scale(.8);
+    opacity:0;
+  }
+
+  10%{
+    opacity:.8;
+  }
+
+  100%{
+    transform:translateY(-120vh) scale(1.2);
+    opacity:0;
+  }
+
+}
